@@ -5,6 +5,10 @@ knife                                     🔪
 index finger pointing at viewer           🫵
 sobbing and crying                        😭
 flame fire                                🔥
+pray                                      🙏
+love heart                               ❤️
+laugh                                     😂
+flame heart                            ❤️‍🔥
 grinning face                             😀
 grinning face with big eyes               😃
 grinning face with smiling eyes           😄
@@ -12,7 +16,6 @@ beaming face with smiling eyes            😁
 grinning squinting face                   😆
 grinning face with sweat                  😅
 rolling on the floor laughing             🤣
-face with tears of joy                    😂
 slightly smiling face                     🙂
 upside-down face                          🙃
 melting face                              🫠
@@ -142,8 +145,6 @@ two hearts                                💕
 heart decoration                          💟
 heart exclamation                        ❣️
 broken heart                              💔
-mending heart                          ❤️‍🩹
-red heart                                ❤️
 pink heart                                🩷
 orange heart                              🧡
 yellow heart                              💛
@@ -207,7 +208,6 @@ heart hands                               🫶
 open hands                                👐
 palms up together                         🤲
 handshake                                 🤝
-folded hands                              🙏
 writing hand                             ✍️
 nail polish                               💅
 selfie                                    🤳
@@ -493,13 +493,7 @@ women holding hands                       👭
 woman and man holding hands               👫
 men holding hands                         👬
 kiss                                      💏
-kiss: woman                    man                   👩‍❤️‍💋‍👨
-kiss: man                      man                     👨‍❤️‍💋‍👨
-kiss: woman                  woman                 👩‍❤️‍💋‍👩
 couple with heart                         💑
-couple with heart: woman         man        👩‍❤️‍👨
-couple with heart: man           man          👨‍❤️‍👨
-couple with heart: woman       woman      👩‍❤️‍👩
 family                                    👪
 family: man                woman                boy               👨‍👩‍👦
 family: man               woman               girl              👨‍👩‍👧
